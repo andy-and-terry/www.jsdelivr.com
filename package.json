@@ -4,7 +4,7 @@
 	"license": "OSL-3.0",
 	"private": true,
 	"dependencies": {
-		"@babel/core": "^7.28.5",
+		"@babel/core": "^7.29.6",
 		"@babel/preset-env": "^7.28.5",
 		"@elastic/elasticsearch": "^9.2.0",
 		"@koa/etag": "^5.0.2",
