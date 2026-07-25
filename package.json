@@ -62,7 +62,7 @@
 		"rollup-plugin-commonjs": "^10.1.0",
 		"rollup-plugin-json": "^4.0.0",
 		"rollup-plugin-ractive": "^2.2.0",
-		"sharp": "^0.34.5",
+		"sharp": "^0.35.0",
 		"signal-exit": "^4.1.0",
 		"srcset": "^5.0.3",
 		"tough-cookie": "^6.0.0"
